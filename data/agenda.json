@@ -1,5 +1,4 @@
 [
-  {"id": "2026-11-10-cpi", "tanggal": "2026-11-10", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Inflasi AS (CPI) Oktober", "catatan": "Penentu utama arah bunga The Fed.", "tipe": "cpi", "otomatis": true},
   {"id": "2026-11-13-ppi", "tanggal": "2026-11-13", "jam": "20.30 WIB", "wilayah": "global", "dampak": "sedang", "judul": "Inflasi produsen AS (PPI)", "catatan": "Sinyal awal tekanan harga ke konsumen.", "tipe": "ppi", "otomatis": true},
   {"id": "2026-11-18-rdg", "tanggal": "2026-11-18", "jam": "14.30 WIB", "wilayah": "lokal", "dampak": "tinggi", "judul": "Keputusan BI Rate (RDG 17–18 Nov)", "catatan": "Arah bunga menentukan rupiah, bank, dan JSMR.", "tipe": "rdg", "otomatis": true},
   {"id": "2026-11-25-pce", "tanggal": "2026-11-25", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Inflasi PCE AS (Oktober 2026)", "catatan": "PCE adalah acuan inflasi utama The Fed.", "tipe": "pce", "otomatis": true},
@@ -29,7 +28,7 @@
   {"id": "2027-03-12-cpi", "tanggal": "2027-03-12", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Inflasi AS (CPI) Februari", "catatan": "Penentu utama arah bunga The Fed.", "perkiraan": true, "tipe": "cpi", "otomatis": true},
   {"id": "2027-03-15-neraca", "tanggal": "2027-03-15", "jam": "±11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Neraca perdagangan Indonesia Februari (BPS)", "catatan": "Surplus besar menopang rupiah.", "perkiraan": true, "tipe": "neraca", "otomatis": true},
   {"id": "2027-03-17-rdg", "tanggal": "2027-03-17", "jam": "±14.30 WIB", "wilayah": "lokal", "dampak": "tinggi", "judul": "Keputusan BI Rate (RDG)", "catatan": "Arah bunga menentukan rupiah, bank, dan JSMR.", "perkiraan": true, "tipe": "rdg", "otomatis": true},
-  {"id": "2027-03-18-fomc", "tanggal": "2027-03-18", "jam": "01.00 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Keputusan suku bunga The Fed (FOMC Maret 2027)", "catatan": "Arah bunga AS menentukan dolar, yield, dan aliran dana asing ke Indonesia.", "tipe": "fomc", "otomatis": true},
+  {"id": "2027-03-18-fomc", "tanggal": "2027-03-18", "jam": "01.00 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Keputusan suku bunga The Fed (FOMC Maret 2027) + proyeksi dot plot", "catatan": "Arah bunga AS menentukan dolar, yield, dan aliran dana asing ke Indonesia.", "tipe": "fomc", "otomatis": true},
   {"id": "2027-04-01-inflasi-id", "tanggal": "2027-04-01", "jam": "±11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Inflasi Indonesia Maret (BPS)", "catatan": "Inflasi rendah memberi ruang BI menurunkan bunga.", "perkiraan": true, "tipe": "inflasi-id", "otomatis": true},
   {"id": "2027-04-02-nfp", "tanggal": "2027-04-02", "jam": "19.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Data tenaga kerja AS (NFP) Maret", "catatan": "Data kuat membuat The Fed tetap ketat: yield dan dolar naik.", "perkiraan": true, "tipe": "nfp", "otomatis": true}
 ]
