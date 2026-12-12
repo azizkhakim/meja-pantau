@@ -1,8 +1,8 @@
 {
- "dibuat": "2026-12-05T08:42:25.019816+00:00",
+ "dibuat": "2026-12-12T15:16:30.987598+00:00",
  "periode": "2 tahun terakhir (60 hari pertama untuk pemanasan indikator)",
  "asumsi": "Order berlaku 5 hari; cut loss diutamakan kalau bersamaan dengan target; maks. 20 hari; biaya beli 0,15% + jual 0,25%.",
- "ihsg_pct": -18.5,
+ "ihsg_pct": -20.3,
  "semua": {
   "A": {
    "n": 275,
