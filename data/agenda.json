@@ -1,6 +1,4 @@
 [
-  {"id": "2026-11-25-pce", "tanggal": "2026-11-25", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Inflasi PCE AS (Oktober 2026)", "catatan": "PCE adalah acuan inflasi utama The Fed.", "tipe": "pce", "otomatis": true},
-  {"id": "2026-11-25-pdb-as", "tanggal": "2026-11-25", "jam": "20.30 WIB", "wilayah": "global", "dampak": "sedang", "judul": "PDB AS kuartal III 2026 (revisi)", "catatan": "Pertumbuhan ekonomi AS memengaruhi yield dan arah bunga The Fed.", "tipe": "pdb-as", "otomatis": true},
   {"id": "2026-12-01-inflasi-id", "tanggal": "2026-12-01", "jam": "11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Inflasi Indonesia November (BPS)", "catatan": "Inflasi rendah memberi ruang BI menurunkan bunga.", "tipe": "inflasi-id", "otomatis": true},
   {"id": "2026-12-01-neraca", "tanggal": "2026-12-01", "jam": "11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Neraca perdagangan Indonesia November (BPS)", "catatan": "Surplus besar menopang rupiah.", "tipe": "neraca", "otomatis": true},
   {"id": "2026-12-04-nfp", "tanggal": "2026-12-04", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Data tenaga kerja AS (NFP) November", "catatan": "Data kuat membuat The Fed tetap ketat: yield dan dolar naik.", "tipe": "nfp", "otomatis": true},
