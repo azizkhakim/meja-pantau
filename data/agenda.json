@@ -1,6 +1,4 @@
 [
-  {"id": "2026-12-01-inflasi-id", "tanggal": "2026-12-01", "jam": "11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Inflasi Indonesia November (BPS)", "catatan": "Inflasi rendah memberi ruang BI menurunkan bunga.", "tipe": "inflasi-id", "otomatis": true},
-  {"id": "2026-12-01-neraca", "tanggal": "2026-12-01", "jam": "11.00 WIB", "wilayah": "lokal", "dampak": "sedang", "judul": "Neraca perdagangan Indonesia November (BPS)", "catatan": "Surplus besar menopang rupiah.", "tipe": "neraca", "otomatis": true},
   {"id": "2026-12-04-nfp", "tanggal": "2026-12-04", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Data tenaga kerja AS (NFP) November", "catatan": "Data kuat membuat The Fed tetap ketat: yield dan dolar naik.", "tipe": "nfp", "otomatis": true},
   {"id": "2026-12-10-fomc", "tanggal": "2026-12-10", "jam": "02.00 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Keputusan suku bunga The Fed (FOMC Desember 2026) + proyeksi dot plot", "catatan": "Arah bunga AS menentukan dolar, yield, dan aliran dana asing ke Indonesia.", "tipe": "fomc", "otomatis": true},
   {"id": "2026-12-10-cpi", "tanggal": "2026-12-10", "jam": "20.30 WIB", "wilayah": "global", "dampak": "tinggi", "judul": "Inflasi AS (CPI) November", "catatan": "Rilis di hari yang sama dengan keputusan The Fed.", "tipe": "cpi", "otomatis": true},
